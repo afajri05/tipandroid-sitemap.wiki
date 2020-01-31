@@ -1,6 +1,6 @@
 Selamat datang ke tipandroid-sitemap wiki!
 
-Disini kami akan share beberapa informasi dari situs kami [tipandroid](https://www.tipandroid.com/):
+Disini kami akan share beberapa informasi dari situs kami [tipandroid](rel:dofollow https://www.tipandroid.com/):
 
 ## Tentang Tipandroid
 
